@@ -1,62 +1,45 @@
 Start Date,End Date,Brand,Conversion path,Sales,Purchases,New-to-brand product sales,New-to-brand purchases,Sponsored Brands display frequency,Sponsored Display display frequency,Amazon DSP display frequency,Sponsored Brands video frequency,Amazon DSP online video frequency,Sponsored TV streaming TV frequency,Amazon DSP streaming TV frequency,Amazon DSP audio frequency,Sponsored Products frequency,Sponsored Display frequency,Sponsored Display online video frequency,Currency
-2026-10-18 00:00:00,2026-10-27 00:00:00,ProBiora Health,Online Video (Amazon DSP) > Display (Amazon DSP) > [Purchase],194.79,4.0,39.95,1.0,0.0,0.0,24.0,0.0,12.75,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-20 00:00:00,2026-11-14 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Sponsored Products > [Purchase],439.35,12.0,399.4,11.0,0.0,0.0,0.0,1.3333333333333333,0.0,0.0,0.0,0.0,1.5833333333333333,0.0,0.0,USD
+2026-10-31 00:00:00,2026-11-24 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Sponsored Products > [Purchase],627.5,13.0,559.77,11.0,0.0,0.0,0.0,1.1538461538461537,0.0,0.0,0.0,0.0,1.4615384615384615,0.0,0.0,USD
 2026-11-03 00:00:00,2026-11-06 00:00:00,ProBiora Health,(Sponsored Display) > Full-Funnel > [Purchase],57.9,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,USD
 2026-10-29 00:00:00,2026-10-29 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products >  (Sponsored Display) > [Purchase],74.95,1.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,USD
-2026-10-17 00:00:00,2026-11-14 00:00:00,ProBiora Health,Display (Sponsored Brands) > [Purchase],8125.81,151.0,5802.32,112.0,1.2384105960264902,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-26 00:00:00,2026-11-11 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Display (Sponsored Brands) > [Purchase],374.75,4.0,299.8,3.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-31 00:00:00,2026-11-08 00:00:00,ProBiora Health,(Sponsored Display) > Sponsored Products > [Purchase],101.85,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,USD
-2026-10-22 00:00:00,2026-10-22 00:00:00,ProBiora Health,Display (Amazon DSP) > Online Video (Sponsored Brands) > [Purchase],74.95,1.0,0.0,0.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-18 00:00:00,2026-10-18 00:00:00,ProBiora Health,Sponsored Products > Display (Amazon DSP) > [Purchase],21.95,1.0,0.0,0.0,0.0,0.0,41.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,USD
-2026-10-20 00:00:00,2026-10-29 00:00:00,ProBiora Health,Online Video (Amazon DSP) > [Purchase],535.05,9.0,0.0,0.0,0.0,0.0,0.0,0.0,5.777777777777778,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-19 00:00:00,2026-10-19 00:00:00,ProBiora Health,Online Video (Amazon DSP) > Display (Amazon DSP) > Sponsored Products > [Purchase],21.95,1.0,0.0,0.0,0.0,0.0,12.0,0.0,26.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-28 00:00:00,2026-10-28 00:00:00,ProBiora Health,Full-Funnel >  (Sponsored Display) > [Purchase],39.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,USD
-2026-11-05 00:00:00,2026-11-10 00:00:00,ProBiora Health,Display (Sponsored Brands) > Online Video (Sponsored Brands) > [Purchase],374.75,4.0,299.8,3.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-28 00:00:00,2026-10-28 00:00:00,ProBiora Health,Online Video (Amazon DSP) > Display (Amazon DSP) >  (Sponsored Display) > Sponsored Products > [Purchase],91.8,1.0,91.8,1.0,0.0,0.0,1.0,0.0,7.0,0.0,0.0,0.0,1.0,1.0,0.0,USD
-2026-10-24 00:00:00,2026-10-24 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products > Full-Funnel > [Purchase],22.95,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
-2026-10-17 00:00:00,2026-10-30 00:00:00,ProBiora Health,Display (Amazon DSP) > [Purchase],2205.8,62.0,61.9,2.0,0.0,0.0,9.935483870967742,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-20 00:00:00,2026-10-22 00:00:00,ProBiora Health,Online Video (Amazon DSP) > Sponsored Products > [Purchase],189.85,3.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-11-02 00:00:00,2026-11-12 00:00:00,ProBiora Health,Full-Funnel > Display (Sponsored Brands) > Sponsored Products > [Purchase],258.7,3.0,0.0,0.0,1.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-11-07 00:00:00,2026-11-07 00:00:00,ProBiora Health,(Sponsored Display) > Full-Funnel > Sponsored Products > [Purchase],17.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,USD
-2026-10-19 00:00:00,2026-11-12 00:00:00,ProBiora Health,Sponsored Products > Online Video (Sponsored Brands) > [Purchase],397.65,7.0,264.8,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
-2026-10-18 00:00:00,2026-10-26 00:00:00,ProBiora Health,Display (Amazon DSP) > Online Video (Amazon DSP) > [Purchase],150.7,6.0,0.0,0.0,0.0,0.0,10.333333333333334,0.0,3.1666666666666665,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-11-13 00:00:00,2026-11-13 00:00:00,ProBiora Health,Display (Full-Funnel) > Sponsored Products > [Purchase],57.95,1.0,57.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-11-01 00:00:00,2026-11-05 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Full-Funnel > [Purchase],149.9,2.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-18 00:00:00,2026-11-13 00:00:00,ProBiora Health,Sponsored Products >  (Sponsored Display) > [Purchase],291.6,7.0,233.75,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7142857142857142,1.5714285714285714,0.0,USD
-2026-10-23 00:00:00,2026-10-23 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > Online Video (Sponsored Brands) > [Purchase],74.95,1.0,74.95,1.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-22 00:00:00,2026-10-22 00:00:00,ProBiora Health,Online Video (Amazon DSP) >  (Sponsored Display) > [Purchase],17.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,3.0,0.0,USD
+2026-11-15 00:00:00,2026-11-19 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products > Online Video (Sponsored Brands) > [Purchase],189.85,3.0,189.85,3.0,1.6666666666666667,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,Display (Sponsored Brands) > [Purchase],8133.55,159.0,5520.31,114.0,1.3396226415094339,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-26 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Display (Sponsored Brands) > [Purchase],569.62,7.0,419.72,5.0,1.1428571428571428,0.0,0.0,1.2857142857142858,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-31 00:00:00,2026-11-20 00:00:00,ProBiora Health,(Sponsored Display) > Sponsored Products > [Purchase],135.81,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.25,2.0,0.0,USD
+2026-10-29 00:00:00,2026-10-29 00:00:00,ProBiora Health,Online Video (Amazon DSP) > [Purchase],114.4,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-11-05 00:00:00,2026-11-27 00:00:00,ProBiora Health,Display (Sponsored Brands) > Online Video (Sponsored Brands) > [Purchase],794.47,9.0,644.57,7.0,1.2222222222222223,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-10-30 00:00:00,ProBiora Health,Display (Amazon DSP) > [Purchase],62.9,2.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-11-02 00:00:00,2026-11-26 00:00:00,ProBiora Health,Full-Funnel > Display (Sponsored Brands) > Sponsored Products > [Purchase],314.68,4.0,55.98,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,USD
+2026-11-07 00:00:00,2026-11-15 00:00:00,ProBiora Health,(Sponsored Display) > Full-Funnel > Sponsored Products > [Purchase],57.9,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,3.5,0.0,USD
+2026-11-20 00:00:00,2026-11-20 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products > Online Video (Sponsored Brands) > Display (Full-Funnel) > Full-Funnel > [Purchase],74.95,1.0,0.0,0.0,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
+2026-11-04 00:00:00,2026-11-27 00:00:00,ProBiora Health,Sponsored Products > Online Video (Sponsored Brands) > [Purchase],741.49,11.0,309.77,5.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.5454545454545454,0.0,0.0,USD
+2026-11-13 00:00:00,2026-11-17 00:00:00,ProBiora Health,Display (Full-Funnel) > Sponsored Products > [Purchase],79.9,2.0,57.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
+2026-11-20 00:00:00,2026-11-20 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Sponsored Products > Display (Sponsored Brands) > [Purchase],33.96,1.0,33.96,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
+2026-11-01 00:00:00,2026-11-18 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Full-Funnel > [Purchase],224.85,3.0,74.95,1.0,0.0,0.0,0.0,1.6666666666666667,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-30 00:00:00,2026-11-25 00:00:00,ProBiora Health,Sponsored Products >  (Sponsored Display) > [Purchase],326.32,7.0,230.46,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8571428571428572,1.2857142857142858,0.0,USD
+2026-11-23 00:00:00,2026-11-23 00:00:00,ProBiora Health,Display (Sponsored Brands) > Full-Funnel > Sponsored Products > [Purchase],18.66,1.0,18.66,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
+2026-11-25 00:00:00,2026-11-26 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > Online Video (Sponsored Brands) > [Purchase],138.58,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
 2026-11-07 00:00:00,2026-11-07 00:00:00,ProBiora Health,Display (Sponsored Brands) >  (Sponsored Display) > Sponsored Products > [Purchase],35.9,1.0,35.9,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,USD
-2026-10-23 00:00:00,2026-10-23 00:00:00,ProBiora Health,Sponsored Products >  (Sponsored Display) > Online Video (Sponsored Brands) > [Purchase],17.95,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,5.0,1.0,0.0,USD
-2026-10-22 00:00:00,2026-11-10 00:00:00,ProBiora Health,Display (Full-Funnel) > [Purchase],387.4,11.0,321.55,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-23 00:00:00,2026-10-24 00:00:00,ProBiora Health,Display (Amazon DSP) >  (Sponsored Display) > [Purchase],43.9,2.0,0.0,0.0,0.0,0.0,6.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,USD
-2026-10-17 00:00:00,2026-10-30 00:00:00,ProBiora Health,Display (Amazon DSP) > Sponsored Products > [Purchase],428.3,11.0,0.0,0.0,0.0,0.0,9.454545454545455,0.0,0.0,0.0,0.0,0.0,1.0909090909090908,0.0,0.0,USD
-2026-10-24 00:00:00,2026-10-24 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Display (Sponsored Brands) > Full-Funnel > Sponsored Products > [Purchase],39.95,1.0,39.95,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
-2026-10-18 00:00:00,2026-10-18 00:00:00,ProBiora Health,Display (Amazon DSP) > Online Video (Amazon DSP) > Full-Funnel > [Purchase],74.95,1.0,0.0,0.0,0.0,0.0,3.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-26 00:00:00,2026-10-26 00:00:00,ProBiora Health,Display (Amazon DSP) > Display (Sponsored Brands) > [Purchase],39.95,1.0,0.0,0.0,2.0,0.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-26 00:00:00,2026-10-26 00:00:00,ProBiora Health,Display (Amazon DSP) >  (Sponsored Display) > Display (Sponsored Brands) > [Purchase],21.95,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,USD
+2026-11-02 00:00:00,2026-11-23 00:00:00,ProBiora Health,Display (Full-Funnel) > [Purchase],228.56,8.0,127.75,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-10-30 00:00:00,ProBiora Health,Display (Amazon DSP) > Sponsored Products > [Purchase],79.9,1.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
+2026-11-24 00:00:00,2026-11-24 00:00:00,ProBiora Health,Full-Funnel > Online Video (Sponsored Brands) > Sponsored Products > [Purchase],46.36,1.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
 2026-10-30 00:00:00,2026-10-30 00:00:00,ProBiora Health,Sponsored Products > Online Video (Sponsored Brands) > Full-Funnel > [Purchase],39.95,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-24 00:00:00,2026-10-24 00:00:00,ProBiora Health,Sponsored Products >  (Sponsored Display) > Full-Funnel > [Purchase],74.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,0.0,USD
-2026-10-17 00:00:00,2026-11-14 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > [Purchase],4519.25,63.0,2465.25,33.0,0.0,0.0,0.0,1.1746031746031746,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-26 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > [Purchase],4774.94,67.0,2383.2,32.0,0.0,0.0,0.0,1.164179104477612,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
 2026-11-06 00:00:00,2026-11-06 00:00:00,ProBiora Health,Display (Sponsored Brands) > Full-Funnel >  (Sponsored Display) > [Purchase],74.95,1.0,74.95,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,USD
-2026-10-23 00:00:00,2026-11-05 00:00:00,ProBiora Health,Full-Funnel > Display (Sponsored Brands) > [Purchase],231.65,5.0,231.65,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-24 00:00:00,2026-10-24 00:00:00,ProBiora Health,Display (Full-Funnel) > Full-Funnel > [Purchase],39.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-11-23 00:00:00,2026-11-23 00:00:00,ProBiora Health,Display (Full-Funnel) > Display (Sponsored Brands) > [Purchase],74.95,1.0,74.95,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-11-05 00:00:00,2026-11-17 00:00:00,ProBiora Health,Full-Funnel > Display (Sponsored Brands) > [Purchase],115.75,3.0,93.8,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
 2026-10-30 00:00:00,2026-10-30 00:00:00,ProBiora Health,Display (Amazon DSP) > Display (Sponsored Brands) > Sponsored Products > [Purchase],22.95,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,USD
-2026-10-17 00:00:00,2026-10-17 00:00:00,ProBiora Health,(Sponsored Display) > Display (Amazon DSP) > Online Video (Amazon DSP) > Full-Funnel > [Purchase],17.95,1.0,0.0,0.0,0.0,0.0,16.0,0.0,4.0,0.0,0.0,0.0,0.0,1.0,0.0,USD
-2026-10-23 00:00:00,2026-10-23 00:00:00,ProBiora Health,Online Video (Sponsored Brands) > Display (Full-Funnel) > [Purchase],74.95,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-20 00:00:00,2026-11-14 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products > [Purchase],1401.4,30.0,1034.75,23.0,2.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,USD
-2026-10-18 00:00:00,2026-11-14 00:00:00,ProBiora Health,(Sponsored Display) > [Purchase],415.1,16.0,17.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.875,0.0,USD
-2026-10-27 00:00:00,2026-11-04 00:00:00,ProBiora Health,Display (Sponsored Brands) > Full-Funnel > [Purchase],282.75,5.0,149.9,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-19 00:00:00,2026-11-11 00:00:00,ProBiora Health,Sponsored Products > Display (Sponsored Brands) > [Purchase],981.05,20.0,498.5,10.0,1.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.45,0.0,0.0,USD
-2026-10-21 00:00:00,2026-10-21 00:00:00,ProBiora Health,Online Video (Amazon DSP) > Display (Sponsored Brands) > [Purchase],39.95,1.0,39.95,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,Display (Sponsored Brands) > Sponsored Products > [Purchase],1270.96,35.0,949.36,26.0,1.7714285714285714,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4285714285714286,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,(Sponsored Display) > [Purchase],595.58,18.0,55.27,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.1666666666666665,0.0,USD
+2026-10-29 00:00:00,2026-11-24 00:00:00,ProBiora Health,Display (Sponsored Brands) > Full-Funnel > [Purchase],607.44,10.0,246.8,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-30 00:00:00,2026-11-26 00:00:00,ProBiora Health,Sponsored Products > Display (Sponsored Brands) > [Purchase],1233.4,25.0,605.16,13.0,1.24,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.52,0.0,0.0,USD
 2026-11-04 00:00:00,2026-11-04 00:00:00,ProBiora Health,Display (Sponsored Brands) > Display (Full-Funnel) > Full-Funnel > [Purchase],39.95,1.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-21 00:00:00,2026-11-12 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > [Purchase],1422.45,31.0,804.1,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7096774193548387,0.0,0.0,USD
-2026-10-26 00:00:00,2026-10-26 00:00:00,ProBiora Health,Full-Funnel > Online Video (Sponsored Brands) > [Purchase],74.95,1.0,74.95,1.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-19 00:00:00,2026-11-14 00:00:00,ProBiora Health,Full-Funnel > Sponsored Products > [Purchase],581.15,16.0,501.25,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.25,0.0,0.0,USD
-2026-10-19 00:00:00,2026-11-10 00:00:00,ProBiora Health,Sponsored Products > Display (Full-Funnel) > [Purchase],256.7,5.0,84.85,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-21 00:00:00,2026-10-21 00:00:00,ProBiora Health,Display (Amazon DSP) > Display (Sponsored Brands) > Full-Funnel > [Purchase],74.95,1.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-30 00:00:00,2026-11-27 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > [Purchase],1132.18,31.0,598.8,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7096774193548387,0.0,0.0,USD
+2026-11-19 00:00:00,2026-11-19 00:00:00,ProBiora Health,Full-Funnel > Online Video (Sponsored Brands) > [Purchase],74.95,1.0,74.95,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,Full-Funnel > Sponsored Products > [Purchase],874.16,23.0,463.35,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4782608695652173,0.0,0.0,USD
+2026-11-10 00:00:00,2026-11-19 00:00:00,ProBiora Health,Sponsored Products > Display (Full-Funnel) > [Purchase],86.51,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,USD
+2026-11-23 00:00:00,2026-11-23 00:00:00,ProBiora Health,Display (Sponsored Brands) > Online Video (Sponsored Brands) > Sponsored Products > [Purchase],57.95,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
 2026-11-08 00:00:00,2026-11-08 00:00:00,ProBiora Health,Full-Funnel > Sponsored Products > Display (Sponsored Brands) > [Purchase],74.95,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-17 00:00:00,2026-11-14 00:00:00,ProBiora Health,Full-Funnel > [Purchase],5836.5,113.0,4142.55,76.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-19 00:00:00,2026-10-19 00:00:00,ProBiora Health,Display (Amazon DSP) > Display (Full-Funnel) > [Purchase],39.95,1.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
-2026-10-17 00:00:00,2026-11-14 00:00:00,ProBiora Health,Sponsored Products > [Purchase],24465.35,693.0,15737.0,484.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3650793650793651,0.0,0.0,USD
-2026-10-25 00:00:00,2026-10-25 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > Display (Sponsored Brands) > [Purchase],17.95,1.0,17.95,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,USD
-2026-10-20 00:00:00,2026-11-02 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > Display (Full-Funnel) > [Purchase],57.9,2.0,39.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,Full-Funnel > [Purchase],6165.04,120.0,4117.07,76.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,USD
+2026-10-29 00:00:00,2026-11-27 00:00:00,ProBiora Health,Sponsored Products > [Purchase],27577.38,739.0,17126.2,491.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3870094722598105,0.0,0.0,USD
+2026-11-02 00:00:00,2026-11-02 00:00:00,ProBiora Health,Sponsored Products > Full-Funnel > Display (Full-Funnel) > [Purchase],17.95,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,USD
